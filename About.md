@@ -1,6 +1,6 @@
 Welcome to the GyverQuest Wiki!
 
-GiverQuest is an adventure game built completely in AppGiver. 
+GyverQuest is an adventure game built completely in AppGyver. 
 
 Collect items, upgrade your equipment, and explore the dungeons as your own custom character. 
 
