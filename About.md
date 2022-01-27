@@ -1,4 +1,4 @@
-Welcome to the GiverQuest Wiki!
+Welcome to the GyverQuest Wiki!
 
 GiverQuest is an adventure game built completely in AppGiver. 
 
