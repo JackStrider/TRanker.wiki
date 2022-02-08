@@ -1,0 +1,26 @@
+## NewUser Stories
+
+|As a | I want to | so that I can|
+|-|-|-|
+| NewUser    |   create an account       |      save my lists    |
+| NewUser    |   load in all my current tasks       |      be up to date and fully onboarded    |
+
+## SinglListUser Stories
+
+|As a | I want to | so that I can|
+|-|-|-|
+| SinglListUser|   put all my tasks on one list       |      keep any tasks from getting lost    |
+
+## MultiListUser Stories
+
+|As a | I want to | so that I can|
+|-|-|-|
+| MultiListUser |   sort my tasks by category       |      keep track of a large number of tasks better    |
+
+## RankingListUser Stories
+
+|As a | I want to | so that I can|
+|-|-|-|
+| RankingListUser |   rank my tasks       |      put my most time-sensitive tasks at the top    |
+| RankingListUser |   rank my tasks       |      put my most time-consuming tasks at the top    |
+| RankingListUser |   rank my tasks       |      put my most arbitrarily important tasks at the top    |
