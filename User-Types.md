@@ -4,4 +4,4 @@ SingleListUser - Someone who wants all their to-do items on one list.
 
 MultiListUder - Someone who wants their to-do lists for different subjects separate.
 
-RankingListUser - Someone who wants their to-do items ranked on a scale they determine.
+RankingListUser - Someone who wants their to-do items ranked on a scale they determine. (see [The Prioritizer (https://github.com/JackStrider/TRanker/wiki/Personas#these-are-the-expected-personas-for-this-app))
