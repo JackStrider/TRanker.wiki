@@ -16,6 +16,7 @@
 |As a | I want to | so that I can|
 |-|-|-|
 | MultiListUser |   sort my tasks by category       |      keep track of a large number of tasks better    |
+| MultiListUser |   all my to-do lists in one place       |      organize them better    |
 
 ## RankingListUser Stories
 
