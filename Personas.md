@@ -9,7 +9,6 @@
 # Danny Doall
 
 Age: 29
-
 Gender: Non-binary
 
 Location: Texas
