@@ -9,10 +9,15 @@
 # Danny Doall
 
 Age: 29
+
 Gender: Non-binary
+
 Location: Texas
+
 Work: Design Contractor
+
 User Type: NewUser 
+
 -Perspective User Type: MultiListUser, RankingListUser
 
 Danny is a contract designer. They are also in an underground robot wars league and loves cooking. Danny has one master list for all the things he needs to get done for his work, league, and cooking. Because of this, they are not getting tasks done on time due to losing track of them on the list.
