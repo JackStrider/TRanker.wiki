@@ -22,3 +22,9 @@ For work, they design logos and website graphics. For each client, they need to 
 For their robotics league, they are a mechanic and will need to bring different tools and parts to each competition depending on the tasks and opponents. They also need to pre-build parts, some of which need to be installed pre-fight.
 
 For cooking, they have a lot of different recipes they want to try. They also need to make sure they pick up the right ingredients for each recipe.
+
+# Frank Forgetter
+
+
+
+Frank has a 9-5 and likes to relax on his couch with a beer. He doesn't have much to do but what he does need to do, he usually forgets. Frank doesn't have any form of to-do list, though his wife keeps telling him to make one.
