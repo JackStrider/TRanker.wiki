@@ -1,5 +1,3 @@
-# These are the expected personas for this app
-
 |**Persona**|**Description**|
 |-|-|
 |The Overworker|Someone who is losing track of all their tasks because they have so much to do.|
