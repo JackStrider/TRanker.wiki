@@ -5,3 +5,20 @@
 |The Prioratizer|Someone who gets the most important tasks done first.|
 |The SimplUser|Someone who wants everything in one place and easy to see. Won't use any extra features.|
 |The Organizer|Someone who likes their to-do lists sorted into categories like task type, location, or time.|
+
+# Danny Doall
+
+Age: 29
+Gender: Non-binary
+Location: Texas
+Work: Design Contractor
+User Type: NewUser 
+-Perspective User Type: MultiListUser, RankingListUser
+
+Danny is a contract designer. They are also in an underground robot wars league and loves cooking. Danny has one master list for all the things he needs to get done for his work, league, and cooking. Because of this, they are not getting tasks done on time due to losing track of them on the list.
+
+For work, they design logos and website graphics. For each client, they need to track each piece of art that needs to be submitted, some of which is time-sensitive. 
+
+For their robotics league, they are a mechanic and will need to bring different tools and parts to each competition depending on the tasks and opponents. They also need to pre-build parts, some of which need to be installed pre-fight.
+
+For cooking, they have a lot of different recipes they want to try. They also need to make sure they pick up the right ingredients for each recipe.
