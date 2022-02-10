@@ -25,6 +25,13 @@ For cooking, they have a lot of different recipes they want to try. They also ne
 
 # Frank Forgetter
 
-
+* Age: 56
+* Gender: Male
+* Location: Wisconsin
+* Work: Accountant
+* User Type: NewUser 
+* -Perspective User Type: SingleListUser
 
 Frank has a 9-5 and likes to relax on his couch with a beer. He doesn't have much to do but what he does need to do, he usually forgets. Frank doesn't have any form of to-do list, though his wife keeps telling him to make one.
+
+Frank only needs one list. It will usually consist of: take out the trash, clean the gutters, and buy more beer. 
