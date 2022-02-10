@@ -1,0 +1,1 @@
+This is a page dedicated to one to-do list. This page will only be helpful for MultiListUsers and will be used when they click on or create a new secondary list. From this page, users can also add tasks from secondary lists to the main list. 
