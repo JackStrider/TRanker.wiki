@@ -1,4 +1,3 @@
-# Known Data Types:
 * User Login
   * Username
   * Password
