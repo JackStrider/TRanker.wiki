@@ -4,7 +4,7 @@
   * Password
   * Number Of Lists
 
-* List Data
+* List Data (per list)
   * List Length
   * Entry
     * Entry Text
