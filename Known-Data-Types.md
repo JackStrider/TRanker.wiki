@@ -8,6 +8,6 @@
   * List Length
   * Entry
     * Entry Text
-    * Entry Rank
     * Entry Parent List
+    * Entry Rank On Parent List
   * List Number
