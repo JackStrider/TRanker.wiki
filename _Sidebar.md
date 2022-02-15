@@ -1,0 +1,1 @@
+https://github.com/JackStrider/TRanker/wiki/Landing-Page
