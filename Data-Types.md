@@ -15,13 +15,6 @@
 |UserID|string|[ERROR]|
 
 * UserTasks
-  * **ListItIsOn** (string)
-  * **OnPrimaryList** (bool)
-  * **TaskCompleted** (bool)
-  * **TaskName** (string)
-  * **TaskRank** (number)
-  * **TaskText** (string) | Default: [ERROR]
-  * **UserID** (string) | Default: [ERROR]
 
 |**Name**|**Type**|**Default Value|
 |-|-|-|
