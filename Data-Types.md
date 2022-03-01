@@ -1,12 +1,18 @@
-* User Login
-  * Username
-  * Password
-  * Number Of Lists
+* User
+  * **UserID** (string) | Default: [ERROR]
+  * **NumberOfLists** (number) | Default: 1
+  * **Username** (string) | Default: [ERROR]
 
-* List Data (per list)
-  * List Length
-  * Entry
-    * Entry Text
-    * Entry Parent List
-    * Entry Rank On Parent List
-  * List Number
+* TaskLists
+  * **ListLength** (number) | Default: 0
+  * **ListName** (string) | Default: New List
+  * **UserID** (string) | Default: [ERROR]
+
+* UserTasks
+  * **ListItIsOn** (bool)
+  * **OnPrimaryList** (bool)
+  * **TaskCompleted** (bool)
+  * **TaskName** (string)
+  * **TaskRank** (number)
+  * **TaskText** (string) | Default: [ERROR]
+  * **UserID** (string) | Default: [ERROR]
