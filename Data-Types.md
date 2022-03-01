@@ -1,6 +1,6 @@
 ### User
 
-|**Name**|**Type**|**Default Value|
+|**Name**|**Type**|**Default Value**|
 |-|-|-|
 |UserID|string|[ERROR]|
 |NumberOfLists|number|1|
@@ -8,7 +8,7 @@
 
 ### TaskLists
 
-|**Name**|**Type**|**Default Value|
+|**Name**|**Type**|**Default Value**|
 |-|-|-|
 |ListLength|number|0|
 |ListName|string|New List|
@@ -16,7 +16,7 @@
 
 ### UserTasks
 
-|**Name**|**Type**|**Default Value|
+|**Name**|**Type**|**Default Value**|
 |-|-|-|
 |ListItIsOn|string|New List|
 |OnPrimaryList|bool|false|
