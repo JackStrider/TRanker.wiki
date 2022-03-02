@@ -18,7 +18,7 @@
 
 |**Name**|**Type**|**Default Value**|
 |-|-|-|
-|ListItIsOn|string|New List|
+|ListItIsOn|string|[NO LIST]|
 |OnPrimaryList|bool|false|
 |TaskCompleted|bool|false|
 |TaskName|string|Task Name|
