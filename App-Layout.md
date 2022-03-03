@@ -1,1 +1,3 @@
-Hold
+## Landing Page
+
+This is the default starting page for all returning users. It is where the user's main list will be, along with a list of their other to-do lists. New lists can be generated here, along with new tasks for the main list. This page is helpful for both the MultiListUser and SingleListUser. The SingleListUser will have their single list displayed here, cutting out every other page of the app. The MultiListUser will have their most important tasks from across all lists in one place, and a section to view all other lists.
