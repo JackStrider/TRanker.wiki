@@ -12,7 +12,7 @@
 |-|-|-|
 |ListLength|number|0|
 |ListName|string|New List|
-|UserID|string|[ERROR]|
+|UserID|string||
 
 ### UserTasks
 
@@ -24,4 +24,4 @@
 |TaskName|string|Task Name|
 |TaskText|string|Task Text|
 |TaskRank|number|0|
-|UserID|string|[ERROR]|
+|UserID|string||
