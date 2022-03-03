@@ -2,9 +2,9 @@
 
 |**Name**|**Type**|**Default Value**|
 |-|-|-|
-|UserID|string|[ERROR]|
+|UserID|string||
 |NumberOfLists|number|1|
-|Username|string|[ERROR]|
+|Username|string||
 
 ### TaskLists
 
