@@ -1,1 +1,0 @@
-The login page is the initial page all users will see when starting the app for the first time. Their login credentials will be saved once an account is made and will only need to be inputted again if the user logs out. This page is useful for the NewUser. 
