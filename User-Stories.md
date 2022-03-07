@@ -4,7 +4,6 @@
 |-|-|-|
 | NewUser    |   create an account       |      save my lists    |
 | NewUser    |   load in all my current tasks       |      be up to date and fully onboarded    |
-| NewUser    |   create my first task       |      learn how to make a task    |
 | NewUser    |   create my first list       |      get started tracking my tasks    |
 
 ## SinglListUser Stories
