@@ -11,6 +11,7 @@
 |As a | I want to | so that I can|
 |-|-|-|
 | SinglListUser|   put all my tasks on one list       |      keep any tasks from getting lost    |
+| SinglListUser|   have a task automatically added to my primary list if it is added from the main page       |      add tasks faster and easier    |
 
 ## MultiListUser Stories
 
