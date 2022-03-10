@@ -10,7 +10,7 @@ The default starting page for all returning users. It is where the user's main l
 
 Dedicated to one to-do list. This page will only be helpful for MultiListUsers and will be used when they click on or create a new secondary list. From this page, users can also add tasks from secondary lists to the main list.
 
-## New Task
+## New Task Page
 
 A page that pops up as a window over either the To-Do List Page or Landing Page, depending on whichever called New Task, when the "create" button is pressed to specify details about the new task being added. 
 
