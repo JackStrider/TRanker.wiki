@@ -34,6 +34,8 @@
 |-|-|-|
 | SignedInUser |   be automatically logged in when I return to the app       |      access my tasks faster    |
 
+***
+# Not in use
 ## RankingListUser Stories
 
 |As a | I want to | so that I can|
