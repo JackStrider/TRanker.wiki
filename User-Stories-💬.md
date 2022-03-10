@@ -26,6 +26,13 @@
 |As a | I want to | so that I can|
 |-|-|-|
 | AuthenticatedUser |   see only my tasks       |      use the app    |
+| AuthenticatedUser |   log in       |      access the app    |
+
+## SignedInUser
+
+|As a | I want to | so that I can|
+|-|-|-|
+| SignedInUser |   be automatically logged in when I return to the app       |      access my tasks faster    |
 
 ## RankingListUser Stories
 
