@@ -21,6 +21,12 @@
 | MultiListUser |   sort my tasks by category       |      keep track of a large number of tasks better    |
 | MultiListUser |   all my to-do lists in one place       |      organize them better    |
 
+## AuthenticatedUser
+
+|As a | I want to | so that I can|
+|-|-|-|
+| AuthenticatedUser |   see only my tasks       |      use the app    |
+
 ## RankingListUser Stories
 
 |As a | I want to | so that I can|
