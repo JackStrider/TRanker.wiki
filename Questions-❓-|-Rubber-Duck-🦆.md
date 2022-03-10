@@ -2,10 +2,11 @@
 
 * The Create A Task page on the web portal does not complete making a task and does not return the user to the last menu.
 ***
-# Firebase Questions
+# Questions
+## Firebase Questions
 
 
-# Agile Questions
+## Agile Questions
 
 * When implementing agile practices, will I need to focus more on backlogging issues or improving functionality?
   * Will improving functionality comes from dealing with the backlog?
