@@ -1,4 +1,6 @@
-NewUser - Someone who just downloaded the app and is about to start using it.
+NonAppUser - Someone who has not made a TRanker account
+
+NonAccountUser - Someone who has TRanker downloaded but does not have an account.
 
 SingleListUser - Someone who wants all their to-do items on one list.
 
