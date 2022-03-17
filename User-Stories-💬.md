@@ -1,10 +1,19 @@
-## NotAuthenticatedUser
+# NotAuthenticatedUser
 
 | As a | I want to | so that I can |
 |-|-|-|
 | NotAuthenticatedUser| create an account | use TRanker. |
 
-## AuthenticatedUser
+# AuthenticatedUser
+
+## First use
+
+| As a | I want to | so that I can |
+|-|-|-|
+| NewUser | create my first task | learn how to create tasks. |
+| NewUser | create my first list | get started tracking my tasks. |
+
+## General
 
 | As a | I want to | so that I can |
 |-|-|-|
@@ -14,13 +23,6 @@
 | AuthenticatedUser | sort my tasks by category | keep track of a large number of tasks better. |
 | AuthenticatedUser | all my to-do lists in one place | organize them better. |
 | AuthenticatedUser | put all my tasks on one list | keep any tasks from getting lost. |
-
-## NewUser Stories
-
-| As a | I want to | so that I can |
-|-|-|-|
-| NewUser | create my first task | learn how to create tasks. |
-| NewUser | create my first list | get started tracking my tasks. |
 
 ***
 # Not in use
