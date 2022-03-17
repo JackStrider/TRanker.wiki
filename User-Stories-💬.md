@@ -17,6 +17,12 @@
 | AuthenticatedUser | see only my tasks | use the app |
 | AuthenticatedUser | log in | access the app |
 
+## SignedInUser
+
+|As a | I want to | so that I can|
+|-|-|-|
+| SignedInUser | be automatically logged in when I return to the app | access my tasks faster |
+
 ## NewUser Stories
 
 |As a | I want to | so that I can|
@@ -38,12 +44,6 @@
 |-|-|-|
 | MultiListUser | sort my tasks by category | keep track of a large number of tasks better |
 | MultiListUser | all my to-do lists in one place | organize them better |
-
-## SignedInUser
-
-|As a | I want to | so that I can|
-|-|-|-|
-| SignedInUser | be automatically logged in when I return to the app | access my tasks faster |
 
 ***
 # Not in use
