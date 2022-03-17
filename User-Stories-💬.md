@@ -11,7 +11,6 @@
 | AuthenticatedUser | see only my tasks | use TRanker. |
 | AuthenticatedUser | log in | access TRanker. |
 | AuthenticatedUser | be automatically logged in when I return to the app | access my tasks faster. |
-| AuthenticatedUser | have a task automatically added to my primary list if it is added from the main page | add tasks faster and easier. |
 | AuthenticatedUser | sort my tasks by category | keep track of a large number of tasks better. |
 | AuthenticatedUser | all my to-do lists in one place | organize them better. |
 | AuthenticatedUser | put all my tasks on one list | keep any tasks from getting lost. |
