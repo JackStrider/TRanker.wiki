@@ -1,19 +1,20 @@
-# NotAuthenticatedUser
+#In Use
+## NotAuthenticatedUser
 
 | As a | I want to | so that I can |
 |-|-|-|
 | NotAuthenticatedUser| create an account | use TRanker. |
 
-# AuthenticatedUser
+## AuthenticatedUser
 
-## First use
+### First use
 
 | As a | I want to | so that I can |
 |-|-|-|
 | NewUser | create my first task | learn how to create tasks. |
 | NewUser | create my first list | get started tracking my tasks. |
 
-## General
+### General
 
 | As a | I want to | so that I can |
 |-|-|-|
