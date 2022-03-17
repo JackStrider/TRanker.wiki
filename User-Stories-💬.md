@@ -1,5 +1,5 @@
 # **In Use**
-## NotAuthenticatedUser
+## NotAuthenticatedUser 
 
 | As a | I want to | so that I can |
 |-|-|-|
