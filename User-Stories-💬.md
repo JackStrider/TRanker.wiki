@@ -1,3 +1,9 @@
+## NonUser 
+
+|As a | I want to | so that I can|
+|-|-|-|
+| NonUser | have the ability to access TRanker | start using TRanker |
+
 ## NonAppUser 
 
 |As a | I want to | so that I can|
