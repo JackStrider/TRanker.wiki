@@ -19,7 +19,7 @@
 | As a | I want to | so that I can |
 |-|-|-|
 | AuthenticatedUser | see only my tasks | use TRanker. |
-| AuthenticatedUser | log in | access TRanker. |
+| AuthenticatedUser | log in | use TRanker. |
 | AuthenticatedUser | be automatically logged in when I return to the app | access my tasks faster. |
 | AuthenticatedUser | sort my tasks by category | keep track of a large number of tasks better. |
 | AuthenticatedUser | all my to-do lists in one place | organize them better. |
