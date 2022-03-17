@@ -1,4 +1,4 @@
-# In Use
+# **In Use**
 ## NotAuthenticatedUser
 
 | As a | I want to | so that I can |
@@ -26,7 +26,7 @@
 | AuthenticatedUser | put all my tasks on one list | keep any tasks from getting lost. |
 
 ***
-# Not in use
+# **Not in use**
 ## AuthenticatedUser Stories
 
 | As a | I want to | so that I can |
