@@ -1,5 +1,4 @@
-**User definition: Anyone who uses a device that can access TRanker**
-
+User definition: Anyone who uses a device that can access TRanker
 | Name | Description |
 |-|-|
 | NonUser | Someone who does not use a device that can access TRanker. |
