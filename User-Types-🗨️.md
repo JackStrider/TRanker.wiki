@@ -1,3 +1,5 @@
+User definition : Anyone who uses a device that can access TRanker
+
 | Name | Description |
 |-|-|
 | NonAppUser | A user who has not made a TRanker account. |
