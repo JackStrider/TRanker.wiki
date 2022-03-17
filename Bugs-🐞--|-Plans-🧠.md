@@ -1,6 +1,9 @@
 # Bugs
 
-* The Create A Task page on the web portal does not complete making a task and does not return the user to the last menu.
+* Unable to use the AppGyver web portal for viewing TRanker.
+
+* The block that sets the idToken is not accepting the code that is supposed to go there.
+
 ***
 # Plans
 
