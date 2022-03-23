@@ -27,3 +27,5 @@
 | As a | I want to | so that I can |
 |-|-|-|
 | AuthenticatedUser | rank my tasks | put my most important tasks at the top. |
+| AuthenticatedUser | edit my tasks | change mistakes I made. |
+| AuthenticatedUser | see only the tasks I made | use TRanker. |
