@@ -17,6 +17,7 @@
 | AuthenticatedUser | sort my tasks by category | keep track of a large number of tasks better. |
 | AuthenticatedUser | all my to-do lists in one place | organize them better. |
 | AuthenticatedUser | put all my tasks on one list | keep any tasks from getting lost. |
+| AuthenticatedUser | sign out | be signed out. |
 
 ***
 # Not in use
