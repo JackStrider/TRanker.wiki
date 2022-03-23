@@ -7,14 +7,6 @@
 
 ## AuthenticatedUser
 
-### First use
-
-| As a | I want to | so that I can |
-|-|-|-|
-
-
-### General
-
 | As a | I want to | so that I can |
 |-|-|-|
 | AuthenticatedUser | create my first task | learn how to create tasks. |
