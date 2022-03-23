@@ -11,13 +11,14 @@
 
 | As a | I want to | so that I can |
 |-|-|-|
-| NewUser | create my first task | learn how to create tasks. |
-| NewUser | create my first list | get started tracking my tasks. |
+
 
 ### General
 
 | As a | I want to | so that I can |
 |-|-|-|
+| AuthenticatedUser | create my first task | learn how to create tasks. |
+| AuthenticatedUser | create my first list | get started tracking my tasks. |
 | AuthenticatedUser | see only my tasks | use TRanker. |
 | AuthenticatedUser | log in | use TRanker. |
 | AuthenticatedUser | be automatically logged in when I return to the app | access my tasks faster. |
