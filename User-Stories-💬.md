@@ -26,6 +26,4 @@
 
 | As a | I want to | so that I can |
 |-|-|-|
-| AuthenticatedUser | rank my tasks | put my most time-sensitive tasks at the top. |
-| AuthenticatedUser | rank my tasks | put my most time-consuming tasks at the top. |
-| AuthenticatedUser | rank my tasks | put my most arbitrarily important tasks at the top. |
+| AuthenticatedUser | rank my tasks | put my most important tasks at the top. |
