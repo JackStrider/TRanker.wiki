@@ -1,8 +1,7 @@
 # Bugs
 
-* Unable to use the AppGyver web portal for viewing TRanker.
-
-* The block that sets the idToken is not accepting the code that is supposed to go there.
+* Page redirect on signup button is not working
+  * An account can be created properly with the button, the page just isn't redirected to the Landing Page
 
 ***
 # Plans
