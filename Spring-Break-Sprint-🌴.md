@@ -31,7 +31,8 @@
 ✓ Log user UID on sign in
 
 * Filter tasks by UID
-* Clear log on signout
+
+✓ Clear log on signout
 
 # Ranking tasks
 
