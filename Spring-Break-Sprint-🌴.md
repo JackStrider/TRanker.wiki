@@ -7,11 +7,17 @@
 ## Path
 
 ✓ Create new page for editing tasks
+
 ✓ Set tapping tasks to open new window in model
+
 ✓ Create name, description, and rank fields
+
 ✓ Set fields default to the tasks current data in those fields
+
 ✓ Create save button
+
 ✓ Rig button up to send new data to firebase
+
 ✓ Close window
 
 # User specific tasks
