@@ -20,7 +20,7 @@
 
 ✓ Close window
 
-# User specific tasks
+# ✓ User specific tasks
 
 | As a | I want to | so that I can |
 |-|-|-|
