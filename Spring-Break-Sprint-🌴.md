@@ -30,7 +30,7 @@
 
 ✓ Log user UID on sign in
 
-* Filter tasks by UID
+✓ Filter tasks by UID
 
 ✓ Clear log on signout
 
