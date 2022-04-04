@@ -4,7 +4,7 @@
 |-|-|-|
 | AuthenticatedUser | edit my tasks | change mistakes I made. |
 
-## Path
+## ✓ Path
 
 ✓ Create new page for editing tasks
 
@@ -26,7 +26,7 @@
 |-|-|-|
 | AuthenticatedUser | see only the tasks I made | use TRanker. |
 
-## Path
+## ✓ Path
 
 ✓ Log user UID on sign in
 
