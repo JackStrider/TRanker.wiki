@@ -5,6 +5,8 @@
 
 * Users can see lists that are theirs, but no tasks. Even those that are theirs.
 
+* Currently, the list a task is in on saved as the lists name. I should change it so it is the lists id or two users with the same list name will share tasks
+
 ***
 # Plans
 
