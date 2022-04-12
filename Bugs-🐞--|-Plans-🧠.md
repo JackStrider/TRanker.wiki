@@ -5,6 +5,8 @@
 
 * Users can see each other's lists in the list dropdown on the edit task page
 
+* Users can see lists that are their's, but no tasks. Even those that are their's.
+
 ***
 # Plans
 
