@@ -3,6 +3,8 @@
 * Page redirect on signup button is not working
   * An account can be created properly with the button, the page just isn't redirected to the Landing Page
 
+* Users can see each other's lists in the list dropdown on the edit task page
+
 ***
 # Plans
 
