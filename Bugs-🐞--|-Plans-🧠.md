@@ -11,4 +11,7 @@
 # Plans
 
 * Ranked tasks: Users can adjust the order, or "rank", of tasks on their list
+  * Page built, need to create a system to put a tasks rank value at the mid point between the items that will be above and below it. 
+
+
 * Ordered master list: Users can choose the order of the tasks on their master list
