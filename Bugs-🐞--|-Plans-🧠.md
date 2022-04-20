@@ -7,6 +7,8 @@
 
 * Currently, the list a task is in on saved as the lists name. I should change it so it is the lists id or two users with the same list name will share tasks
 
+* To-do list page header now shows list ID code and not list name
+
 ***
 # Plans
 
