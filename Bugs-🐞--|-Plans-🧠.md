@@ -4,6 +4,7 @@
   * An account can be created properly with the button, the page just isn't redirected to the Landing Page
 
 * Users can see lists that are theirs, but no tasks. Even those that are theirs.
+  * Seems to be the filtering conditions on the Data Variable. Any makes all not show up
 
 * To-do list page header now shows list ID code and not list name
 
