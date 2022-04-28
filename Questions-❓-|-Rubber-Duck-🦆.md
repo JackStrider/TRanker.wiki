@@ -30,6 +30,6 @@ Ranking a task:
 - Take retrieved records and order them by rank
 
 VVVVVVVVVV[Need to figure out]VVVVVVVVVVV
-- Use retrieved record rank to check the sorted retrieved records for any tasks ranked < the task selected to place new task above
+- [Maybe did?] Use retrieved record rank to check the sorted retrieved records for any tasks ranked < the task selected to place new task above
 - If there are no tasks ranked <, set new task's rank to chosen task to place above's rank minus 0.00001
 - If there are tasks ranked <, get next value and set new task's rank to the middle point of chosen task to place above's rank and next in list's rank
