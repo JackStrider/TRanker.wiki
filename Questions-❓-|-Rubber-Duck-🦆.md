@@ -28,7 +28,7 @@ Ranking a task:
 - A record request is made using the task chosen to be placed above's id is used to get all of its data
 - A records request is made using the list ID of the chosen task to place new task above
 
-V[Need to figure out]V
+VVVVVVVVVV[Need to figure out]VVVVVVVVVVV
 - Take retrieved records and order them by rank
 - Use retrieved record rank to check the sorted retrieved records for any tasks ranked < the task selected to place new task above
 - If there are no tasks ranked <, set new task's rank to chosen task to place above's rank minus 0.00001
