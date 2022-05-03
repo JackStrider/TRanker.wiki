@@ -5,7 +5,11 @@
 
 * Using ranking on variables doesn't allow data to be accessed. Must create local list and reorder to get it working.
 
-* To-do list page header now shows list ID code and not list name
+* To-do list page header now shows list ID code and not list name.
+
+* A task created on a list with no tasks will not be able to give it a rank. 
+
+* If the rank of the first task on a list is 0, it will and should not be able to give it a lower rank. Must make first created task's rank = 1
 
 ***
 # Plans
