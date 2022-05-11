@@ -18,13 +18,6 @@
 | AuthenticatedUser | all my to-do lists in one place | organize them better. |
 | AuthenticatedUser | put all my tasks on one list | keep any tasks from getting lost. |
 | AuthenticatedUser | sign out | be signed out. |
-
-***
-# Not in use
-## AuthenticatedUser Stories
-
-| As a | I want to | so that I can |
-|-|-|-|
 | AuthenticatedUser | rank my tasks | put my most important tasks at the top. |
 | AuthenticatedUser | edit my tasks | change mistakes I made. |
 | AuthenticatedUser | see only the tasks I made | use TRanker. |
